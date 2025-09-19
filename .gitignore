@@ -1,0 +1,19 @@
+cat <<EOF > .gitignore
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.env
+.venv/
+venv/
+
+# macOS
+.DS_Store
+
+# Docker
+*.log
+*.pid
+
+# Kubernetes
+*.yaml~
